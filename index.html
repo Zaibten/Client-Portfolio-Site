@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdur Rehman Khan Bangash | Chief Executive Officer</title>
+<meta name="description" content="Port Operations, Customs, Logistics and Business Management. 20+ years across the UAE and Pakistan.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14264d;--navy2:#0a1530;--gold:#b98a2e;--gold2:#e8c068;--mist:#e8eef7;--steel:#8fa3c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Lato',Arial,sans-serif;background:var(--navy2);color:var(--mist);overflow-x:hidden;line-height:1.75}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
+a{color:inherit}
+#bg{position:fixed;inset:0;z-index:0}
+#pre{position:fixed;inset:0;z-index:100;background:var(--navy2);display:grid;place-items:center;text-align:center;transition:transform 1s cubic-bezier(.77,0,.18,1)}
+#pre.off{transform:translateY(-100%)}
+#pre b{font:900 clamp(2rem,6vw,3.4rem)/1.15 'Playfair Display',serif;letter-spacing:3px}#pre b i{color:var(--gold2);font-style:normal}
+.bar{width:220px;height:2px;background:rgba(143,163,196,.25);margin:20px auto 0}.bar span{display:block;height:100%;width:0;background:var(--gold2)}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:60}
+#cd,#cr{position:fixed;top:0;left:0;pointer-events:none;z-index:99;border-radius:50%;display:none}
+#cd{width:7px;height:7px;background:var(--gold2);margin:-3px}
+#cr{width:38px;height:38px;border:1px solid var(--gold2);margin:-19px;transition:width .25s,height .25s,margin .25s,background .25s}
+#cr.h{width:64px;height:64px;margin:-32px;background:rgba(232,192,104,.12)}
+@media(pointer:fine){#cd,#cr{display:block}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 6vw;transition:.4s}
+nav.s{padding:13px 6vw;background:rgba(10,21,48,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(185,138,46,.35)}
+nav b{font:900 1.05rem 'Playfair Display',serif;letter-spacing:2px}nav b i{color:var(--gold2);font-style:normal}
+nav div a{text-decoration:none;margin-left:24px;font-size:.72rem;letter-spacing:3px;text-transform:uppercase;position:relative;padding:4px 0}
+nav div a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold2);transition:.35s}
+nav div a:hover::after{width:100%}
+section{position:relative;z-index:2;padding:130px 7vw}
+.alt{background:rgba(10,21,48,.84);backdrop-filter:blur(6px)}
+.wrap{max-width:1150px;margin:auto}
+.tag{display:inline-block;background:var(--navy);padding:6px 18px;letter-spacing:5px;font-size:.7rem;color:var(--gold2);border-left:3px solid var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:18px}
+h2{font-size:clamp(2rem,4.6vw,3.4rem);color:#fff;line-height:1.15;margin-bottom:14px}h2 em{color:var(--gold2);font-style:italic}
+.lead{max-width:800px;color:#cdd8ea;font-size:1.06rem;margin-top:12px}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;gap:4vw;flex-wrap:wrap;padding-top:120px}
+.hero .txt{flex:1 1 460px}
+.eyebrow{letter-spacing:7px;font-size:.78rem;color:var(--gold2);text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.8rem,7.4vw,6rem);line-height:1;color:#fff;margin:18px 0;font-weight:900}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}h1 .ln span{display:block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+h1 .ln:nth-child(2) span{transition-delay:.18s;background:linear-gradient(90deg,var(--steel),#fff,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.loaded h1 .ln span{transform:none}
+.role{font-size:1.25rem;height:2em;color:var(--steel);letter-spacing:2px}.role b{color:var(--gold2);display:inline-block;transition:.5s}
+.rule{width:0;height:3px;background:linear-gradient(90deg,var(--gold),transparent);margin:16px 0 22px;transition:width 1.6s .6s}.loaded .rule{width:260px}
+.fade{opacity:0;transform:translateY(30px);transition:1s .9s}.loaded .fade{opacity:1;transform:none}
+.btns{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 34px;border:1px solid var(--gold);text-decoration:none;letter-spacing:3px;font-size:.75rem;text-transform:uppercase;font-weight:700;position:relative;overflow:hidden;transition:.35s;z-index:0}
+.btn::before{content:"";position:absolute;inset:0;background:var(--gold2);transform:translateX(-101%);transition:.45s;z-index:-1}
+.btn:hover::before{transform:none}.btn:hover{color:var(--navy2);box-shadow:0 14px 34px rgba(185,138,46,.35)}
+.btn.fill{background:var(--gold);color:var(--navy2)}.btn.fill::before{background:#fff}
+.portrait{flex:0 1 340px;perspective:900px;position:relative}
+.frame{position:relative;width:100%;max-width:310px;aspect-ratio:4/5;margin:auto;transform-style:preserve-3d;transition:transform .15s}
+.frame .ph{position:absolute;inset:0;border:2px solid var(--gold);background:var(--navy);display:grid;place-items:center;overflow:hidden;box-shadow:0 35px 70px rgba(0,0,0,.6)}
+.ph .mono{font:900 5rem 'Playfair Display',serif;color:var(--gold2)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%);animation:sh 5s infinite}
+@keyframes sh{40%,100%{transform:translateX(120%)}}
+.frame::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid rgba(185,138,46,.55);transform:translateZ(-40px)}
+.ring{position:absolute;inset:-60px;border:1px dashed rgba(232,192,104,.4);border-radius:50%;animation:spin 30s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge{position:absolute;background:rgba(20,38,77,.92);border:1px solid var(--gold);padding:10px 16px;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;transform:translateZ(70px);animation:fl 4s ease-in-out infinite}
+.badge b{display:block;font:900 1.5rem 'Playfair Display',serif;color:var(--gold2);letter-spacing:0}
+.b1{left:-34px;top:12%}.b2{right:-30px;bottom:14%;animation-delay:-2s}
+@keyframes fl{50%{translate:0 -12px}}
+.scroll{position:absolute;bottom:28px;left:50%;width:24px;height:40px;border:2px solid var(--steel);border-radius:13px;transform:translateX(-50%)}
+.scroll::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;background:var(--gold2);border-radius:2px;animation:sc 1.6s infinite}
+@keyframes sc{to{opacity:0;transform:translateY(14px)}}
+/* marquee */
+.mq{position:relative;z-index:2;background:var(--gold);color:var(--navy2);overflow:hidden;white-space:nowrap;padding:16px 0;transform:rotate(-1.2deg);margin:-20px -20px 0}
+.mq div{display:inline-block;animation:mq 30s linear infinite;font:700 1.15rem 'Playfair Display',serif;letter-spacing:3px;text-transform:uppercase}
+.mq span{margin:0 26px}.mq span::after{content:"◆";margin-left:52px;font-size:.7rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* panels */
+.panel{background:linear-gradient(160deg,rgba(20,38,77,.9),rgba(10,21,48,.9));border:1px solid rgba(143,163,196,.22);padding:30px;position:relative;transition:transform .15s,border-color .4s,box-shadow .4s;will-change:transform}
+.panel:hover{border-color:var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.4),0 0 0 1px rgba(185,138,46,.3)}
+.grid{display:grid;gap:22px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));perspective:1000px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{border:1px solid rgba(185,138,46,.6);padding:7px 16px;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+.chips span:hover{background:var(--gold);color:var(--navy2)}
+.stat{text-align:center}.stat strong{display:block;font:900 3.6rem 'Playfair Display',serif;color:var(--gold2);line-height:1.1}
+.stat span{color:var(--steel);font-size:.85rem}
+/* career path */
+.path{margin:50px 0 10px}.path svg{width:100%;overflow:visible}
+.path .ln{fill:none;stroke:var(--gold2);stroke-width:3;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 3.2s ease}
+.path.in .ln{stroke-dashoffset:0}
+.path circle{fill:var(--navy2);stroke:var(--gold2);stroke-width:3;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .6s cubic-bezier(.3,1.8,.5,1)}
+.path.in circle{transform:scale(1)}
+.path text{fill:var(--mist);font:700 15px Lato;letter-spacing:2px;opacity:0;transition:opacity .8s}.path.in text{opacity:1}
+.path text.y{fill:var(--gold2);font:900 22px 'Playfair Display'}
+/* timeline */
+.tl{position:relative;margin-top:60px}
+.tl::before,.tl .fill{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:rgba(143,163,196,.25);transform:translateX(-50%)}
+.tl .fill{bottom:auto;height:0;background:linear-gradient(var(--gold),var(--gold2));box-shadow:0 0 18px var(--gold2)}
+.job{position:relative;width:46%;margin-bottom:70px}
+.job:nth-child(odd){margin-right:auto}.job:nth-child(even){margin-left:auto}
+.job::after{content:"";position:absolute;top:34px;width:20px;height:20px;background:var(--navy2);border:3px solid var(--steel);transform:rotate(45deg);transition:.6s}
+.job:nth-child(odd)::after{right:-12.8%;margin-right:-10px}.job:nth-child(even)::after{left:-12.8%;margin-left:-10px}
+.job.on::after{border-color:var(--gold2);background:var(--gold);box-shadow:0 0 0 8px rgba(232,192,104,.18),0 0 25px var(--gold2)}
+.job .yr{font:900 3.4rem 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1px var(--gold);line-height:1;opacity:.85}
+.job h3{font-size:1.5rem;color:#fff;margin:6px 0 2px}.job em{display:block;color:var(--steel);font-size:.9rem;margin-bottom:14px}
+.job .tg{position:absolute;top:-14px;right:20px;background:var(--gold);color:var(--navy2);font-size:.65rem;letter-spacing:3px;font-weight:700;padding:4px 12px;text-transform:uppercase}
+li{list-style:none;position:relative;padding-left:22px;margin:8px 0;color:#cdd8ea;opacity:1;transform:none;transition:.6s}
+li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.job.on li{opacity:1;transform:none}
+/* flip */
+.flip{height:260px;perspective:1000px;cursor:pointer}
+.fi{position:relative;height:100%;transition:transform .9s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flip:hover .fi,.flip.f .fi{transform:rotateY(180deg)}
+.fr,.bk{position:absolute;inset:0;backface-visibility:hidden;padding:30px;border:1px solid rgba(143,163,196,.25);display:flex;flex-direction:column;justify-content:center}
+.fr{background:linear-gradient(160deg,var(--navy),var(--navy2))}.fr .n{font:900 3.4rem 'Playfair Display',serif;color:rgba(232,192,104,.3);line-height:1}
+.fr h3{font-size:1.5rem;color:#fff}.fr small{color:var(--gold2);letter-spacing:3px;font-size:.68rem;text-transform:uppercase;margin-top:8px}
+.bk{background:var(--gold);color:var(--navy2);transform:rotateY(180deg)}.bk h3{margin-bottom:8px}.bk p{font-weight:700;font-size:.93rem;line-height:1.7}
+/* bars */
+.meter{margin:22px 0}.meter div.l{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:8px}.meter div.l b{color:var(--gold2)}
+.meter .t{height:8px;background:rgba(143,163,196,.2);overflow:hidden}.meter .t i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width 2s cubic-bezier(.2,.8,.2,1)}
+.row{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid rgba(143,163,196,.2)}.row span:last-child{color:var(--steel);text-align:right}
+.val .ic{font:900 2.6rem 'Playfair Display',serif;color:var(--gold2)}.val h3{color:#fff;margin:6px 0}.val p{color:#cdd8ea;font-size:.93rem}
+/* cv */
+.cv{background:linear-gradient(135deg,var(--navy),var(--navy2));border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);overflow:hidden}
+.cvw{display:flex;align-items:center;gap:60px;flex-wrap:wrap;justify-content:center}
+.doc{width:210px;height:290px;background:#fff;position:relative;transform-style:preserve-3d;animation:dr 9s ease-in-out infinite;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+@keyframes dr{0%,100%{transform:perspective(900px) rotateY(-28deg) rotateX(6deg)}50%{transform:perspective(900px) rotateY(28deg) rotateX(-4deg)}}
+.doc::before{content:"";position:absolute;top:0;left:0;right:0;height:84px;background:var(--navy)}
+.doc::after{content:"";position:absolute;top:84px;left:0;right:0;height:3px;background:var(--gold)}
+.doc i{position:absolute;left:16px;right:16px;height:5px;background:#d9e1ee}
+.doc b{position:absolute;left:16px;top:22px;width:100px;height:9px;background:var(--steel);box-shadow:0 16px 0 -2px var(--gold2),0 32px 0 -3px var(--steel)}
+.cv .txt{max-width:500px}.cv p{color:#cdd8ea;margin:14px 0 28px}
+/* contact */
+.cg a{text-decoration:none;display:block;font-size:1.05rem;word-break:break-word}.cg small{display:block;letter-spacing:5px;color:var(--gold2);font-size:.68rem;margin-bottom:8px;font-weight:700}
+.big{font:900 clamp(1.6rem,4vw,3rem) 'Playfair Display',serif;margin-top:50px;color:#fff;text-decoration:none;display:inline-block;border-bottom:2px solid var(--gold);transition:.3s}.big:hover{color:var(--gold2)}
+footer{position:relative;z-index:2;text-align:center;padding:30px;color:var(--steel);font-size:.78rem;letter-spacing:2px;border-top:1px solid rgba(143,163,196,.2);background:var(--navy2)}
+#top{position:fixed;right:26px;bottom:26px;z-index:50;width:48px;height:48px;border:1px solid var(--gold);background:rgba(10,21,48,.9);color:var(--gold2);display:grid;place-items:center;text-decoration:none;opacity:0;pointer-events:none;transition:.4s}#top.v{opacity:1;pointer-events:auto}
+/* reveal */
+.rv,.rl,.rr,.zm{opacity:0;transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv{transform:translateY(60px)}.rl{transform:translateX(-80px)}.rr{transform:translateX(80px)}.zm{transform:scale(.85)}
+.in{opacity:1!important;transform:none!important}
+@media(max-width:860px){.about{grid-template-columns:1fr}.tl::before,.tl .fill{left:12px}.job{width:100%;padding-left:34px}.job:nth-child(n){margin-left:0}.job:nth-child(n)::after{left:-1px;right:auto;margin:0}nav div a:not(:last-child){display:none}.b1{left:-8px}.b2{right:-8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.rl,.rr,.zm,li,.fade{opacity:1;transform:none}h1 .ln span{transform:none}.path .ln{stroke-dashoffset:0}.path circle{transform:none}.path text{opacity:1}}
+body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 45%,rgba(4,9,22,.55))}
+.stmt{padding:150px 7vw}.stmt p{max-width:1000px;margin:auto;font:700 clamp(1.8rem,4.2vw,3.4rem)/1.3 'Playfair Display',serif;color:#fff}.stmt .w{opacity:.14;display:inline-block}
+.hs{padding:110px 7vw;background:rgba(10,21,48,.88)}.hs-in{position:relative}
+.hs-track{display:flex;flex-direction:column;gap:34px}.hcard{width:100%}
+.yrbig,.hs-bar,.hs-hint{display:none}
+.hs.hz{padding:0;height:100vh;overflow:hidden}.hs.hz .hs-in{height:100vh;display:flex;flex-direction:column;justify-content:center}
+.hs.hz .hs-track{flex-direction:row;width:max-content;padding:0 7vw;gap:4vw;align-items:center;position:relative;z-index:2}
+.hs.hz .hcard{width:min(560px,78vw);flex:none}.hs.hz .yrbig,.hs.hz .hs-bar,.hs.hz .hs-hint{display:block}
+.yrbig{position:absolute;left:4vw;top:6vh;font:900 clamp(6rem,19vw,16rem)/1 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1px rgba(232,192,104,.35);pointer-events:none}
+.hs-hint{position:absolute;right:7vw;top:12vh;letter-spacing:5px;font-size:.7rem;color:var(--gold2);text-transform:uppercase;animation:fl 2.5s ease-in-out infinite}
+.hs-bar{position:absolute;left:7vw;right:7vw;bottom:8vh;height:2px;background:rgba(143,163,196,.25)}.hs-bar i{display:block;height:100%;width:0;background:var(--gold2);box-shadow:0 0 14px var(--gold2)}
+.hcard{position:relative}.hcard .yr{font:900 3.4rem 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1px var(--gold);line-height:1}
+.hcard h3{font-size:1.6rem;color:#fff;margin:6px 0 2px}.hcard em{display:block;color:var(--steel);font-size:.9rem;margin-bottom:14px}
+.hcard .tg{position:absolute;top:-14px;right:20px;background:var(--gold);color:var(--navy2);font-size:.65rem;letter-spacing:3px;font-weight:700;padding:4px 12px;text-transform:uppercase}
+.hcard li{opacity:1;transform:none}
+.vent{display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center}
+.orb{width:250px;height:250px;border-radius:50%;border:2px solid var(--gold);position:relative;overflow:hidden;background:#0a1530;box-shadow:0 0 60px rgba(42,140,255,.25)}
+.orb::before,.orb::after{content:"";position:absolute;left:-50%;width:200%;height:200%;top:48%;border-radius:40%;background:rgba(42,140,255,.55);animation:wv 7s linear infinite}
+.orb::after{top:54%;background:rgba(111,184,255,.4);animation-duration:11s;animation-direction:reverse}
+@keyframes wv{to{transform:rotate(360deg)}}
+.orb span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;z-index:2;font:900 1.25rem/1.3 'Playfair Display',serif;letter-spacing:3px;text-transform:uppercase;color:#fff}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative;margin-top:70px}
+.flow::before,.fl-line{content:"";position:absolute;top:34px;left:10%;right:10%;height:2px;background:rgba(143,163,196,.25)}
+.fl-line{background:linear-gradient(90deg,var(--gold),var(--gold2));transform-origin:left;box-shadow:0 0 12px var(--gold2);z-index:1}
+.step{position:relative;text-align:center}.step .dot{width:68px;height:68px;margin:0 auto 16px;border:2px solid var(--gold2);border-radius:50%;display:grid;place-items:center;font:900 1.4rem 'Playfair Display',serif;color:var(--gold2);background:var(--navy2);position:relative;z-index:2}
+.step h3{color:#fff;font-size:1.05rem;margin-bottom:4px}.step p{color:#cdd8ea;font-size:.85rem;line-height:1.6}
+.geo{margin-top:40px}.path .pu{fill:none;stroke-width:1.5}.path.in .pu{animation:pu 2.4s ease-out infinite;animation-delay:3s}
+@keyframes pu{0%{transform:scale(1);opacity:.9}100%{transform:scale(4.5);opacity:0}}
+.path text{font-size:15px}.path text.y{font-size:22px}
+#cf input,#cf textarea{background:rgba(10,21,48,.8);border:1px solid rgba(143,163,196,.3);color:#fff;padding:14px 16px;font:inherit;outline:none;transition:.3s;width:100%}
+#cf input:focus,#cf textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(232,192,104,.15)}#cf button{cursor:pointer;justify-self:start;font-family:inherit}
+@media(max-width:860px){.vent{grid-template-columns:1fr}.orb{margin:auto}.flow{grid-template-columns:1fr}.flow::before,.fl-line{display:none}.path text{font-size:22px}.path text.y{font-size:30px}}
+section[id]::before{content:"";position:absolute;top:0;left:7vw;right:7vw;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);transform:scaleX(0);transition:transform 1.6s}
+section.on::before{transform:none}
+#hud{position:fixed;left:26px;bottom:26px;z-index:45;display:flex;gap:14px;align-items:center;background:rgba(10,21,48,.78);backdrop-filter:blur(8px);border:1px solid rgba(185,138,46,.5);padding:12px 20px 12px 16px;transition:opacity .35s,transform .35s;max-width:340px}
+#hud.sw{opacity:0;transform:translateY(10px)}
+#hud span{font:900 2rem 'Playfair Display',serif;color:var(--gold2);line-height:1}
+#hud small{display:block;letter-spacing:4px;font-size:.58rem;color:var(--steel);text-transform:uppercase}
+#hud b{display:block;font:700 1rem 'Playfair Display',serif;color:#fff;line-height:1.2}#hud i{display:block;font-style:normal;font-size:.75rem;color:#cdd8ea}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:250px;gap:18px;margin-top:40px}
+.gi{grid-column:span 4;position:relative;overflow:hidden;border:1px solid rgba(143,163,196,.25);cursor:zoom-in;margin:0;transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.gi.a{grid-column:span 7}.gi.b{grid-column:span 5}.gi.w{grid-column:span 12}.gi:hover{border-color:var(--gold)}
+.gi svg{width:100%;height:100%;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.gi:hover svg{transform:scale(1.08)}
+.gi figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 20px 16px;background:linear-gradient(transparent,rgba(10,21,48,.95));transform:translateY(55%);transition:transform .5s}.gi:hover figcaption{transform:none}
+.gi figcaption b{display:block;font:700 1.1rem 'Playfair Display',serif;color:#fff}.gi figcaption span{font-size:.82rem;color:var(--gold2)}
+.gnote{margin-top:16px;font-size:.78rem;color:var(--steel);letter-spacing:1px}
+#lb{position:fixed;inset:0;z-index:95;background:rgba(5,10,25,.92);backdrop-filter:blur(8px);display:none;place-items:center;align-content:center;padding:5vw;cursor:zoom-out;text-align:center}
+#lb.o{display:grid}#lbi svg{width:min(90vw,1100px);height:auto;max-height:76vh;border:1px solid var(--gold)}#lbc{margin-top:16px;color:var(--gold2);letter-spacing:3px;text-transform:uppercase;font-size:.8rem}
+.gtr{animation:gtr 6s ease-in-out infinite alternate}@keyframes gtr{to{transform:translateX(22px)}}
+.gwv{animation:gwv 6s linear infinite}@keyframes gwv{to{transform:translateX(-100px)}}
+.gdp{animation:gdp 2s linear infinite}@keyframes gdp{0%{transform:translateY(-8px);opacity:0}25%{opacity:1}100%{transform:translateY(46px);opacity:0}}
+.gbl{animation:gbl 2s ease-in-out infinite}@keyframes gbl{50%{opacity:.15}}
+.gcv{animation:gcv 3s linear infinite}@keyframes gcv{to{transform:translateX(-80px)}}
+.gtk{animation:gtk 10s linear infinite}@keyframes gtk{from{transform:translateX(-260px)}to{transform:translateX(1060px)}}
+.gst{animation:gst 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes gst{0%,100%{transform:scale(.92) rotate(-6deg)}50%{transform:scale(1.08) rotate(4deg)}}
+.gds{animation:gds 1.2s linear infinite}@keyframes gds{to{stroke-dashoffset:-24}}
+.gpl{animation:gbl 2.4s infinite}
+body[data-st="2"]::after{background:radial-gradient(ellipse at 50% 40%,rgba(255,154,74,.07),transparent 45%,rgba(4,9,22,.55))}
+body[data-st="3"]::after{background:radial-gradient(ellipse at 50% 40%,rgba(74,168,255,.09),transparent 45%,rgba(4,9,22,.55))}
+@media(max-width:860px){#hud{display:none}.gal{grid-template-columns:1fr;grid-auto-rows:220px}.gi,.gi.a,.gi.b,.gi.w{grid-column:auto}}
+#home::after,#about::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,16,38,.92) 0,rgba(8,16,38,.7) 45%,rgba(8,16,38,.1) 88%)}
+.stmt::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(8,16,38,.55)}
+.alt{background:rgba(10,21,48,.55);backdrop-filter:none}
+#venture{background:linear-gradient(180deg,rgba(10,21,48,.86) 0,rgba(10,21,48,.08) 40%,rgba(10,21,48,.08) 68%,rgba(10,21,48,.82) 100%)}
+.step{background:rgba(10,21,48,.78);padding:0 12px 16px;border:1px solid rgba(143,163,196,.2)}.step .dot{margin-top:-34px}
+.flow{margin-top:110px}
+.hs{background:rgba(10,21,48,.3)}
+.lead,h2{text-shadow:0 2px 16px rgba(5,10,25,.9)}
+</style>
+</head>
+<body>
+<div id="pre"><div><b>Abdur Rehman<br><i>Khan Bangash</i></b><div style="letter-spacing:5px;font-size:.72rem;color:var(--steel);margin-top:12px;text-transform:uppercase">Chief Executive Officer</div><div class="bar"><span id="pb"></span></div></div></div>
+<div id="prog"></div><div id="cd"></div><div id="cr"></div>
+<canvas id="bg"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1530"/><stop offset=".55" stop-color="#1f3a73"/><stop offset="1" stop-color="#e8c068"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a73"/><stop offset="1" stop-color="#0a1530"/></linearGradient>
+<linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f3a73"/><stop offset="1" stop-color="#0a1530"/></linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050b1c"/><stop offset="1" stop-color="#2a4a8c"/></linearGradient>
+<linearGradient id="wtr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb8ff"/><stop offset="1" stop-color="#2a8cff"/></linearGradient>
+<pattern id="yd" width="48" height="28" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="20" height="10" fill="#b98a2e"/><rect x="24" y="2" width="20" height="10" fill="#8fa3c4"/><rect x="2" y="15" width="20" height="10" fill="#1f3a73"/><rect x="24" y="15" width="20" height="10" fill="#e8c068"/></pattern>
+</defs></svg>
+<div id="hud"><span id="hn">01</span><div><small>Now viewing</small><b id="ht">Overview</b><i id="hd">Port · Energy · Enterprise</i></div></div>
+<div id="lb"><div id="lbi"></div><p id="lbc"></p></div>
+<nav id="nav"><b>Abdur Rehman <i>Khan Bangash</i></b><div><a href="#about">Profile</a><a href="#experience">Experience</a><a href="#venture">Enterprise</a><a href="#gallery">Gallery</a><a href="#skills">Expertise</a><a href="#value">Value</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></nav>
+<a id="top" href="#home">↑</a>
+
+<section class="hero" id="home">
+  <div class="txt">
+    <div class="eyebrow fade">Chief Executive Officer</div>
+    <h1><span class="ln"><span>Abdur Rehman</span></span><span class="ln"><span>Khan Bangash</span></span></h1>
+    <div class="rule"></div>
+    <p class="role fade">Specialist in <b id="role">Port Operations</b></p>
+    <p class="fade" style="color:var(--steel);max-width:520px;margin-top:10px">Over 20 years of experience across Dubai port customs and free zone operations, Shell Pakistan and business ownership.</p>
+    <div class="btns fade"><a class="btn fill" href="Abdur_Rehman_Khan_Bangash_CV.pdf" download>Download CV</a><a class="btn" href="#experience">View Experience</a></div>
+  </div>
+  <div class="portrait fade"><div class="ring"></div>
+    <div class="frame" id="frame"><div class="ph"><div class="mono">AR</div><img src="photo.jpg" alt="Abdur Rehman Khan Bangash" onerror="this.remove()"></div>
+    <div class="badge b1"><b>20+</b>Years</div><div class="badge b2"><b>UAE · PK</b>Markets</div></div></div>
+  <div class="scroll"></div>
+</section>
+
+<div class="mq"><div id="mq"></div></div>
+
+<section class="stmt"><p id="stm">Two decades across ports, energy and enterprise: from customs documentation in Dubai to leading his own company as Chief Executive Officer.</p></section>
+
+<section id="about"><div class="wrap">
+  <div class="tag rv">Professional Profile</div>
+  <div class="about">
+    <div>
+      <h2 class="rv">Port expertise, corporate discipline and <em>entrepreneurial leadership</em></h2>
+      <p class="lead rv">Senior operations and logistics professional with over 20 years of experience across Dubai port customs and free zone operations, Shell Pakistan's Kohat region, and business ownership. Began a career in port documentation and progressed to ship and yard planning in a major international trade hub, then served eleven years with a global energy company before founding and leading his own water filtration business as Chief Executive Officer.</p>
+      <p class="lead rv">Open to international opportunities in logistics, port and supply chain operations, or business management.</p>
+      <div class="chips rv"><span>Port Operations</span><span>Customs</span><span>Logistics</span><span>Business Management</span></div>
+    </div>
+    <div class="panel tilt rr"><h3 style="color:var(--gold2);margin-bottom:12px">Career Highlights</h3>
+      <ul><li>Over 20 years of professional experience across the UAE and Pakistan.</li><li>Nine years in Dubai's port, customs and free zone sector, advancing from Clerk to Ship and Yard Planning.</li><li>Eleven years of continuous service with Shell Pakistan in the Kohat region.</li><li>Founded and leads Drink Zam Zam (SMC-Private) Limited as CEO since 2022.</li><li>Holds both UAE (Dubai) and Pakistan driving licences.</li></ul></div>
+  </div>
+  <div class="grid">
+    <div class="panel stat tilt zm"><strong data-n="20" data-s="+">0</strong><span>Years of professional experience</span></div>
+    <div class="panel stat tilt zm" data-d="150"><strong data-n="9">0</strong><span>Years in Dubai port, customs and free zone</span></div>
+    <div class="panel stat tilt zm" data-d="300"><strong data-n="11">0</strong><span>Years with Shell Pakistan</span></div>
+    <div class="panel stat tilt zm" data-d="450"><strong data-n="2022">0</strong><span>Founded Drink Zam Zam as CEO</span></div>
+  </div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+  <div class="tag rv">Professional Experience</div>
+  <h2 class="rv">A Career Built <em>Step by Step</em></h2>
+  <p class="lead rv">From port documentation in Dubai to leading his own company, each role built on the last.</p>
+  <div class="path" id="path"><svg viewBox="0 0 1000 150"><path class="ln" d="M40 110 C180 110 200 40 330 50 S520 110 600 80 S800 30 960 40"/>
+    <circle cx="40" cy="110" r="9"/><circle cx="330" cy="50" r="9" style="transition-delay:.9s"/><circle cx="600" cy="80" r="9" style="transition-delay:1.8s"/><circle cx="960" cy="40" r="9" style="transition-delay:2.7s"/>
+    <text class="y" x="40" y="145" text-anchor="middle">2002</text><text class="y" x="330" y="95" text-anchor="middle" style="transition-delay:.9s">2005</text><text class="y" x="600" y="125" text-anchor="middle" style="transition-delay:1.8s">2011</text><text class="y" x="940" y="85" text-anchor="middle" style="transition-delay:2.7s">2022</text>
+    <text x="40" y="85" text-anchor="middle">CLERK</text><text x="330" y="25" text-anchor="middle" style="transition-delay:.9s">SHIP PLANNING</text><text x="600" y="55" text-anchor="middle" style="transition-delay:1.8s">SHELL PAKISTAN</text><text x="940" y="15" text-anchor="middle" style="transition-delay:2.7s">CEO</text></svg></div>
+  </div></section>
+
+<section class="hs" id="journey"><div class="hs-in">
+  <div class="yrbig" id="yrbig">2002</div><div class="hs-hint">Scroll →</div>
+  <div class="hs-track" id="track">
+    <article class="hcard panel"><span class="tg">Chapter 01</span><div class="yr">2002 – 2005</div><h3>Clerk</h3><em>Dubai Port, Customs &amp; Free Zone | Dubai, UAE</em>
+      <ul><li>Prepared and processed customs and cargo documentation.</li><li>Maintained accurate records and supported clearance procedures in the free zone.</li><li>Built a strong foundation in UAE customs rules and port operations.</li></ul></article>
+    <article class="hcard panel"><span class="tg">Chapter 02</span><div class="yr">2005 – 2009</div><h3>Ship Planning &amp; Yard Planning</h3><em>Dubai Port, Customs &amp; Free Zone | Dubai, UAE</em>
+      <ul><li>Planned vessel and container yard operations in a high-volume international port.</li><li>Coordinated with terminal operations, customs and shipping parties to keep cargo moving to schedule.</li><li>Worked in a fast-paced, deadline-driven and multicultural environment.</li></ul></article>
+    <article class="hcard panel"><span class="tg">Chapter 03</span><div class="yr">2011 – 2022</div><h3>Shell Pakistan – Kohat Region</h3><em>Shell Pakistan | Kohat, Khyber Pakhtunkhwa, Pakistan</em>
+      <ul><li>Eleven years of continuous service with Shell Pakistan in the Kohat region.</li><li>Worked within the safety-focused, standards-driven culture of a global energy company.</li><li>Maintained reliable performance and long-term commitment across more than a decade.</li></ul></article>
+    <article class="hcard panel"><span class="tg">Current</span><div class="yr">2022 – Present</div><h3>Chief Executive Officer</h3><em>Drink Zam Zam (SMC-Private) Limited | Pakistan</em>
+      <ul><li>Own and lead the company and its water filtration plant, setting strategy and overseeing all operations.</li><li>Manage budgeting, procurement, supplier relationships and day-to-day business decisions.</li><li>Lead and supervise staff, ensuring smooth production, quality and delivery of the product.</li><li>Drive business development, customer relationships and growth of the brand.</li></ul></article>
+  </div>
+  <div class="hs-bar"><i id="hsbar"></i></div>
+</div></section>
+
+<section id="venture" class="alt"><div class="wrap">
+  <div class="vent"><div>
+    <div class="tag rv">Enterprise</div>
+    <h2 class="rv">Founder &amp; CEO, <em>Drink Zam Zam</em></h2>
+    <p class="lead rv">Founded and leads Drink Zam Zam (SMC-Private) Limited as Chief Executive Officer since 2022. Owns and leads the company and its water filtration plant, setting strategy and overseeing all operations.</p></div>
+    <div class="orb zm"><span>Water<br>Filtration<br>Plant</span></div></div>
+  <div class="flow" id="flow"><div class="fl-line" id="fll"></div>
+    <div class="step"><div class="dot">01</div><h3>Strategy</h3><p>Sets strategy and oversees all operations.</p></div>
+    <div class="step"><div class="dot">02</div><h3>Procurement</h3><p>Manages budgeting, procurement and supplier relationships.</p></div>
+    <div class="step"><div class="dot">03</div><h3>Production</h3><p>Leads and supervises staff for smooth production.</p></div>
+    <div class="step"><div class="dot">04</div><h3>Quality &amp; Delivery</h3><p>Ensures quality and delivery of the product.</p></div>
+    <div class="step"><div class="dot">05</div><h3>Brand Growth</h3><p>Drives business development, customer relationships and growth of the brand.</p></div>
+  </div>
+</div></section>
+
+<section id="geo"><div class="wrap">
+  <div class="tag rv">Global Footprint</div>
+  <h2 class="rv">From the UAE to <em>Pakistan</em></h2>
+  <p class="lead rv">Nine years in Dubai's port, customs and free zone sector, followed by eleven years with Shell Pakistan in the Kohat region and leadership of his own company in Pakistan. Open to international opportunities.</p>
+  <div class="path geo" id="geo-m"><svg viewBox="0 0 1000 380">
+    <path class="ln" d="M180 270 Q440 10 760 120"/><path class="ln" d="M760 120 L850 165" style="transition-duration:1.4s;transition-delay:3.2s"/>
+    <circle class="pu" cx="180" cy="270" r="9"/><circle cx="180" cy="270" r="9"/>
+    <circle class="pu" cx="760" cy="120" r="9"/><circle cx="760" cy="120" r="9" style="transition-delay:3s"/>
+    <circle class="pu" cx="850" cy="165" r="9"/><circle cx="850" cy="165" r="9" style="transition-delay:4.5s"/>
+    <g><circle r="6" style="fill:#fff;stroke:none"/><animateMotion dur="6s" repeatCount="indefinite" path="M180 270 Q440 10 760 120 L850 165"/></g>
+    <text class="y" x="180" y="315" text-anchor="middle">DUBAI, UAE</text><text x="180" y="342" text-anchor="middle">2002 – 2009 · Port, Customs &amp; Free Zone</text>
+    <text class="y" x="740" y="85" text-anchor="middle" style="transition-delay:3s">KOHAT, PAKISTAN</text><text x="740" y="60" text-anchor="middle" style="transition-delay:3s">2011 – 2022 · Shell Pakistan</text>
+    <text class="y" x="850" y="215" text-anchor="middle" style="transition-delay:4.5s">ISLAMABAD</text><text x="850" y="242" text-anchor="middle" style="transition-delay:4.5s">Current base · CEO, Drink Zam Zam</text></svg></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="tag rv">Gallery</div>
+  <h2 class="rv">Ports, Energy &amp; <em>Enterprise</em></h2>
+  <p class="lead rv">A visual journey through the sectors of a twenty-year career. Click any scene to enlarge.</p>
+  <div class="gal">
+  <figure class="gi a zm"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="url(#sky)"/><circle cx="290" cy="148" r="30" fill="#e8c068"/><rect y="168" width="400" height="82" fill="url(#sea)"/><g fill="#0a1530"><path d="M30 170V70h5v100zM70 170V70h5v100zM20 70h70v6H20z"/><path d="M300 170V60h5v110zM340 170V60h5v110zM290 60h65v6h-65z"/></g><g class="gtr"><rect x="40" y="76" width="14" height="6" fill="#b98a2e"/><path d="M47 82v30" stroke="#e8c068"/><rect x="40" y="112" width="14" height="8" fill="#e8c068"/></g><path d="M95 192L345 192L365 172L95 172Z" fill="#14264d"/><rect x="95" y="186" width="270" height="4" fill="#b98a2e"/><rect x="120" y="152" width="22" height="20" fill="#b98a2e"/><rect x="142" y="152" width="22" height="20" fill="#8fa3c4"/><rect x="164" y="152" width="22" height="20" fill="#1f3a73"/><rect x="186" y="152" width="22" height="20" fill="#e8c068"/><rect x="208" y="152" width="22" height="20" fill="#2a4a8c"/><rect x="142" y="132" width="22" height="20" fill="#e8c068"/><rect x="164" y="132" width="22" height="20" fill="#b98a2e"/><rect x="186" y="132" width="22" height="20" fill="#8fa3c4"/><rect x="250" y="140" width="30" height="32" fill="#e8eef7"/><rect x="254" y="146" width="22" height="5" fill="#0a1530"/><g class="gwv" fill="none" stroke="#e8c068" opacity=".45"><path d="M-50 205 q25-8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/><path d="M-50 225 q25-8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/></g></svg><figcaption><b>Dubai Port &amp; Free Zone</b><span>Port, customs and free zone operations · 2002 – 2009</span></figcaption></figure>
+  <figure class="gi b zm" data-d="120"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#0a1530"/><rect x="20" y="20" width="360" height="170" fill="url(#yd)" opacity=".85"/><rect x="20" y="206" width="360" height="30" fill="#14264d"/><text x="32" y="226" fill="#e8c068" font-size="11" letter-spacing="3" font-family="Lato">QUAY · BERTH 04</text><rect class="gpl" x="68" y="48" width="96" height="56" fill="none" stroke="#fff" stroke-width="2"/><path class="gds" d="M116 104V196" stroke="#e8c068" stroke-width="2" stroke-dasharray="6 6"/></svg><figcaption><b>Container Yard Planning</b><span>Planning vessel and container yard operations</span></figcaption></figure>
+  <figure class="gi zm"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="url(#bgd)"/><g transform="rotate(-8 150 120)"><rect x="70" y="40" width="150" height="180" fill="#e8eef7"/><path d="M85 65h90M85 85h120M85 105h100M85 125h120M85 145h70" stroke="#8fa3c4" stroke-width="4"/></g><g transform="rotate(5 250 130)"><rect x="170" y="30" width="150" height="190" fill="#fff"/><rect x="170" y="30" width="150" height="34" fill="#14264d"/><path d="M185 90h110M185 110h120M185 130h90M185 150h110" stroke="#cdd8ea" stroke-width="4"/></g><g class="gst"><circle cx="280" cy="180" r="34" fill="none" stroke="#b98a2e" stroke-width="5"/><path d="M264 180l12 12 22-26" fill="none" stroke="#b98a2e" stroke-width="6" stroke-linecap="round"/></g></svg><figcaption><b>Customs Documentation</b><span>Cargo documents, records and clearance procedures</span></figcaption></figure>
+  <figure class="gi zm" data-d="120"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="url(#night)"/><g fill="#fff" opacity=".7"><circle cx="40" cy="30" r="1.5"/><circle cx="120" cy="55" r="1.5"/><circle cx="220" cy="25" r="1.5"/><circle cx="330" cy="50" r="1.5"/><circle cx="370" cy="20" r="1.5"/></g><rect y="190" width="400" height="60" fill="#0a1530"/><g fill="#e8eef7"><rect x="30" y="110" width="64" height="80"/><ellipse cx="62" cy="110" rx="32" ry="9"/><rect x="112" y="100" width="64" height="90"/><ellipse cx="144" cy="100" rx="32" ry="9"/><circle cx="300" cy="135" r="40"/></g><g fill="#b98a2e"><rect x="30" y="140" width="64" height="8"/><rect x="112" y="135" width="64" height="8"/><rect x="262" y="132" width="76" height="6"/></g><path d="M276 172l-10 20M324 172l10 20M300 175v17" stroke="#8fa3c4" stroke-width="5"/><path d="M94 182H330" stroke="#b98a2e" stroke-width="6"/><circle class="gbl" cx="62" cy="98" r="3.5" fill="#e8c068"/><circle class="gbl" cx="144" cy="88" r="3.5" fill="#e8c068" style="animation-delay:.7s"/><circle class="gbl" cx="300" cy="94" r="3.5" fill="#e8c068" style="animation-delay:1.3s"/></svg><figcaption><b>Energy Sector</b><span>Eleven years with Shell Pakistan, Kohat region</span></figcaption></figure>
+  <figure class="gi zm" data-d="240"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="url(#bgd)"/><rect x="110" y="18" width="180" height="28" fill="#14264d" stroke="#e8c068"/><text x="200" y="38" text-anchor="middle" fill="#e8c068" font-family="Playfair Display" font-weight="700" font-size="15">DRINK ZAM ZAM</text><g fill="#8fa3c4"><rect x="40" y="90" width="64" height="110" rx="8"/><rect x="168" y="90" width="64" height="110" rx="8"/><rect x="296" y="90" width="64" height="110" rx="8"/></g><g fill="url(#wtr)"><rect x="46" y="130" width="52" height="64"/><rect x="174" y="120" width="52" height="74"/><rect x="302" y="140" width="52" height="54"/></g><g class="gwv" fill="none" stroke="#fff" opacity=".6" clip-path="inset(0)"><path d="M-50 150 q25-8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" transform="translate(0 -70)"/></g><path d="M20 214H380" stroke="#b98a2e" stroke-width="7"/><path d="M72 200v14M200 200v14M328 200v14" stroke="#b98a2e" stroke-width="5"/><circle class="gdp" cx="72" cy="60" r="3.5" fill="#6fb8ff"/><circle class="gdp" cx="200" cy="64" r="3.5" fill="#6fb8ff" style="animation-delay:.7s"/><circle class="gdp" cx="328" cy="60" r="3.5" fill="#6fb8ff" style="animation-delay:1.3s"/></svg><figcaption><b>Water Filtration Plant</b><span>Drink Zam Zam, owned and led since 2022</span></figcaption></figure>
+  <figure class="gi w zm"><svg viewBox="0 0 1000 240" preserveAspectRatio="xMidYMid slice"><rect width="1000" height="240" fill="url(#sky)"/><rect y="190" width="1000" height="50" fill="#0a1530"/><path class="gds" d="M0 215H1000" stroke="#e8c068" stroke-dasharray="14 10"/><rect y="98" width="1000" height="10" fill="#14264d"/><g class="gcv"><rect x="0" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="4" y="57" width="8" height="8" fill="#b98a2e"/><rect x="80" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="84" y="57" width="8" height="8" fill="#b98a2e"/><rect x="160" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="164" y="57" width="8" height="8" fill="#b98a2e"/><rect x="240" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="244" y="57" width="8" height="8" fill="#b98a2e"/><rect x="320" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="324" y="57" width="8" height="8" fill="#b98a2e"/><rect x="400" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="404" y="57" width="8" height="8" fill="#b98a2e"/><rect x="480" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="484" y="57" width="8" height="8" fill="#b98a2e"/><rect x="560" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="564" y="57" width="8" height="8" fill="#b98a2e"/><rect x="640" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="644" y="57" width="8" height="8" fill="#b98a2e"/><rect x="720" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="724" y="57" width="8" height="8" fill="#b98a2e"/><rect x="800" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="804" y="57" width="8" height="8" fill="#b98a2e"/><rect x="880" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="884" y="57" width="8" height="8" fill="#b98a2e"/><rect x="960" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="964" y="57" width="8" height="8" fill="#b98a2e"/><rect x="1040" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="1044" y="57" width="8" height="8" fill="#b98a2e"/><rect x="1120" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="1124" y="57" width="8" height="8" fill="#b98a2e"/><rect x="1200" y="64" width="16" height="34" rx="4" fill="#6fb8ff" opacity=".9"/><rect x="1204" y="57" width="8" height="8" fill="#b98a2e"/></g><g class="gtk"><rect x="0" y="112" width="170" height="68" fill="#14264d" stroke="#e8c068"/><text x="85" y="152" text-anchor="middle" fill="#e8c068" font-family="Playfair Display" font-weight="700" font-size="16">DRINK ZAM ZAM</text><rect x="174" y="132" width="56" height="48" fill="#1f3a73"/><rect x="200" y="138" width="24" height="18" fill="#9fd0ff"/><g fill="#0a1530" stroke="#8fa3c4" stroke-width="3"><circle cx="35" cy="184" r="13"/><circle cx="125" cy="184" r="13"/><circle cx="205" cy="184" r="13"/></g></g></svg><figcaption><b>Quality &amp; Delivery</b><span>From production to delivery of the product</span></figcaption></figure>
+  </div>
+  <p class="gnote">Illustrations created for this portfolio. Real photographs can be added at any time.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="tag rv">Core Competencies</div>
+  <h2 class="rv">Areas of <em>Expertise</em></h2>
+  <p class="lead rv">Hover or tap a card to see the detail.</p>
+  <div class="grid">
+    <div class="flip zm" onclick="this.classList.toggle('f')"><div class="fi"><div class="fr"><div class="n">01</div><h3>Port &amp; Logistics</h3><small>Hover to explore</small></div><div class="bk"><h3>Port &amp; Logistics</h3><p>Ship planning • Container yard planning • Cargo and berth coordination • Supply chain coordination</p></div></div></div>
+    <div class="flip zm" data-d="120" onclick="this.classList.toggle('f')"><div class="fi"><div class="fr"><div class="n">02</div><h3>Customs</h3><small>Hover to explore</small></div><div class="bk"><h3>Customs</h3><p>Customs documentation • Free zone procedures • Regulatory compliance • Record keeping</p></div></div></div>
+    <div class="flip zm" data-d="240" onclick="this.classList.toggle('f')"><div class="fi"><div class="fr"><div class="n">03</div><h3>Management</h3><small>Hover to explore</small></div><div class="bk"><h3>Management</h3><p>Company management • Operations oversight • Budgeting • Vendor management • Team leadership</p></div></div></div>
+    <div class="flip zm" data-d="360" onclick="this.classList.toggle('f')"><div class="fi"><div class="fr"><div class="n">04</div><h3>Industry</h3><small>Hover to explore</small></div><div class="bk"><h3>Industry</h3><p>Oil and gas sector • Water treatment and filtration • UAE and Pakistan markets</p></div></div></div>
+    <div class="flip zm" data-d="480" onclick="this.classList.toggle('f')"><div class="fi"><div class="fr"><div class="n">05</div><h3>Personal</h3><small>Hover to explore</small></div><div class="bk"><h3>Personal</h3><p>Problem solving • Negotiation • Planning and organisation • Reliability • Multicultural teamwork</p></div></div></div>
+  </div>
+  <div class="grid" style="margin-top:60px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <div class="panel tilt rl"><h3 style="color:var(--gold2);margin-bottom:6px">Experience by Sector</h3>
+      <div class="meter"><div class="l"><span>Energy · Shell Pakistan</span><b>11 years</b></div><div class="t"><i data-w="55"></i></div></div>
+      <div class="meter"><div class="l"><span>Port, Customs &amp; Free Zone · Dubai</span><b>9 years</b></div><div class="t"><i data-w="45"></i></div></div>
+      <div class="meter"><div class="l"><span>Business Leadership · CEO</span><b>Since 2022</b></div><div class="t"><i data-w="22"></i></div></div></div>
+    <div class="panel tilt rr"><h3 style="color:var(--gold2);margin-bottom:6px">Languages</h3>
+      <div class="meter"><div class="l"><span>Urdu</span><b>Native</b></div><div class="t"><i data-w="100"></i></div></div>
+      <div class="meter"><div class="l"><span>Pashto</span><b>Native</b></div><div class="t"><i data-w="100"></i></div></div>
+      <div class="meter"><div class="l"><span>Hindko</span><b>Native</b></div><div class="t"><i data-w="100"></i></div></div>
+      <div class="meter"><div class="l"><span>English</span><b>Basic (reading and understanding)</b></div><div class="t"><i data-w="30"></i></div></div></div>
+  </div>
+</div></section>
+
+<section id="value" class="alt"><div class="wrap">
+  <div class="tag rv">What He Brings</div>
+  <h2 class="rv">Value to <em>Your Organisation</em></h2>
+  <div class="grid">
+    <div class="panel val tilt rv"><div class="ic">01</div><h3>International Port Expertise</h3><p>Nine years in Dubai's port, customs and free zone sector, from documentation to ship and yard planning.</p></div>
+    <div class="panel val tilt rv" data-d="150"><div class="ic">02</div><h3>Corporate Discipline</h3><p>Eleven years in the safety-focused, standards-driven culture of a global energy company.</p></div>
+    <div class="panel val tilt rv" data-d="300"><div class="ic">03</div><h3>Entrepreneurial Leadership</h3><p>Founder and CEO who sets strategy, manages budgets and procurement, and leads staff.</p></div>
+    <div class="panel val tilt rv" data-d="450"><div class="ic">04</div><h3>Multicultural Teamwork</h3><p>Experience in fast-paced, deadline-driven and multicultural environments across the UAE and Pakistan.</p></div>
+  </div>
+  <div class="grid" style="margin-top:50px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <div class="panel tilt rl"><h3 style="color:var(--gold2);margin-bottom:8px">Education</h3><div class="row"><span>Intermediate (FSc)<br><small>Central Science College, Kohat, Pakistan</small></span><span>2001</span></div><div class="row"><span>Matriculation<br><small>Indus Public School, Abbottabad, Pakistan</small></span><span>1999</span></div></div>
+    <div class="panel tilt rr"><h3 style="color:var(--gold2);margin-bottom:8px">Licences &amp; Availability</h3><div class="row"><span>Driving licences</span><span>UAE (Dubai) and Pakistan</span></div><div class="row"><span>Availability</span><span>Open to international opportunities</span></div></div>
+  </div>
+</div></section>
+
+<section id="opps" class="alt"><div class="wrap">
+  <div class="tag rv">Opportunities</div>
+  <h2 class="rv">Open to <em>International Roles</em></h2>
+  <div class="grid">
+    <div class="panel val tilt rv"><div class="ic">A</div><h3>Logistics</h3><p>Ship planning, container yard planning, cargo and berth coordination and supply chain coordination, built across years in Dubai port operations.</p></div>
+    <div class="panel val tilt rv" data-d="150"><div class="ic">B</div><h3>Port &amp; Supply Chain Operations</h3><p>Nine years in Dubai's port, customs and free zone sector, coordinating terminal operations, customs and shipping parties.</p></div>
+    <div class="panel val tilt rv" data-d="300"><div class="ic">C</div><h3>Business Management</h3><p>Founder and CEO leading strategy, budgeting, procurement, supplier relationships, staff and brand growth.</p></div>
+  </div>
+  <div style="margin-top:44px;text-align:center" class="rv"><a class="btn fill" href="#contact">Discuss an Opportunity</a></div>
+</div></section>
+
+<section class="cv" id="cv"><div class="wrap cvw">
+  <div class="doc zm"><b></b><i style="top:110px"></i><i style="top:126px;right:60px"></i><i style="top:150px"></i><i style="top:166px"></i><i style="top:182px;right:80px"></i><i style="top:206px"></i><i style="top:222px"></i><i style="top:238px;right:50px"></i></div>
+  <div class="txt rv"><div class="tag">Curriculum Vitae</div><h2>Download the <em>Full CV</em></h2><p>A complete record of professional experience in port operations, customs, logistics and business management, available as a PDF document.</p><a class="btn fill" href="Abdur_Rehman_Khan_Bangash_CV.pdf" download>Download CV (PDF)</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="tag rv">Contact</div>
+  <h2 class="rv">Open to <em>International Opportunities</em></h2>
+  <div class="grid cg">
+    <div class="panel tilt rv"><small>PHONE</small><a href="tel:+923348319218">+92 334 8319218</a></div>
+    <div class="panel tilt rv" data-d="150"><small>EMAIL</small><a href="mailto:adbulrehmanamot@gmail.com">adbulrehmanamot@gmail.com</a></div>
+    <div class="panel tilt rv" data-d="300"><small>ADDRESS</small>House No. 706, Street No. 30, F-17, Tarnol, Islamabad, Pakistan</div>
+  </div>
+  <form class="panel rv" id="cf" style="margin-top:40px;display:grid;gap:16px"><input name="n" placeholder="Your Name" required><input name="e" type="email" placeholder="Your Email" required><textarea name="m" rows="4" placeholder="Your Message" required></textarea><button class="btn fill" type="submit">Send Message</button></form>
+  <a class="big rv" href="mailto:adbulrehmanamot@gmail.com">Let's work together →</a>
+</div></section>
+<footer>© <span id="y"></span> ABDUR REHMAN KHAN BANGASH · ALL RIGHTS RESERVED</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+$('#y').textContent=new Date().getFullYear();
+const kw=['Port Operations','Customs','Logistics','Ship Planning','Yard Planning','Free Zone Procedures','Supply Chain','Business Management','Team Leadership'];
+$('#mq').innerHTML=[...kw,...kw,...kw,...kw].map(k=>`<span>${k}</span>`).join('');
+// preloader
+let p=0;const pt=setInterval(()=>{p+=Math.random()*14+6;$('#pb').style.width=Math.min(p,100)+'%';if(p>=100){clearInterval(pt);setTimeout(()=>{$('#pre').classList.add('off');document.body.classList.add('loaded')},250)}},110);
+// roles
+const roles=['Port Operations','Customs & Free Zone','Logistics','Business Management'];let ri=0;
+setInterval(()=>{const r=$('#role');r.style.opacity=0;r.style.transform='translateY(10px)';setTimeout(()=>{ri=(ri+1)%roles.length;r.textContent=roles[ri];r.style.opacity=1;r.style.transform=''},500)},2600);
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.style.transitionDelay=(t.dataset.d||0)+'ms';t.classList.add('in');
+ t.querySelectorAll('[data-n]').forEach(c=>{const n=+c.dataset.n,s=c.dataset.s||'',t0=performance.now();(function f(x){const q=Math.min((x-t0)/1800,1);c.textContent=Math.round(n*(1-Math.pow(1-q,3)))+s;if(q<1)requestAnimationFrame(f)})(t0)});
+ t.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(t)}),{threshold:.18});
+$$('.rv,.rl,.rr,.zm,.path').forEach(el=>io.observe(el));
+// 3D tilt + magnetic cursor
+$$('.tilt,#frame').forEach(el=>{el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transitionDelay='0ms';el.style.transform=`perspective(900px) rotateY(${x*12}deg) rotateX(${-y*12}deg) translateZ(8px)`});el.addEventListener('mouseleave',()=>el.style.transform='')});
+const cd=$('#cd'),cr=$('#cr');let cx=0,cy=0,rx=0,ry=0;
+addEventListener('mousemove',e=>{cx=e.clientX;cy=e.clientY;cd.style.transform=`translate(${cx}px,${cy}px)`});
+(function c(){rx+=(cx-rx)*.15;ry+=(cy-ry)*.15;cr.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(c)})();
+$$('a,.flip,.chips span').forEach(el=>{el.addEventListener('mouseenter',()=>cr.classList.add('h'));el.addEventListener('mouseleave',()=>cr.classList.remove('h'))});
+// scroll effects
+let sy=0,vel=0,ly=0;
+function onS(){const h=document.documentElement,m=h.scrollHeight-innerHeight;sy=m>0?scrollY/m:0;vel=scrollY-ly;ly=scrollY;$('#prog').style.width=sy*100+'%';
+ $('#nav').classList.toggle('s',scrollY>40);$('#top').classList.toggle('v',scrollY>700);}
+addEventListener('scroll',onS,{passive:true});onS();
+// GSAP scroll animations
+try{
+gsap.registerPlugin(ScrollTrigger);
+const st=$('#stm');st.innerHTML=st.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');
+gsap.to('.w',{opacity:1,stagger:.12,ease:'none',scrollTrigger:{trigger:'#stm',start:'top 82%',end:'bottom 50%',scrub:true}});
+gsap.to('.hero .txt',{y:-90,opacity:.15,ease:'none',scrollTrigger:{trigger:'.hero',start:'center top',end:'bottom top',scrub:true}});
+gsap.fromTo('#fll',{scaleX:0},{scaleX:1,ease:'none',scrollTrigger:{trigger:'#flow',start:'top 78%',end:'bottom 60%',scrub:true}});
+gsap.from('.step',{y:70,opacity:0,stagger:.25,ease:'none',scrollTrigger:{trigger:'#flow',start:'top 88%',end:'bottom 65%',scrub:true}});
+const yrs=['2002','2005','2011','2022'];
+gsap.matchMedia().add('(min-width:861px)',()=>{const hs=$('#journey'),tr=$('#track');hs.classList.add('hz');
+ const dist=()=>tr.scrollWidth-innerWidth;
+ const tw=gsap.to(tr,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:hs,start:'top top',end:()=>'+='+dist(),pin:true,scrub:.7,anticipatePin:1,invalidateOnRefresh:true,onUpdate:q=>{$('#hsbar').style.width=q.progress*100+'%';$('#yrbig').textContent=yrs[Math.min(3,Math.floor(q.progress*4))]}}});
+ gsap.utils.toArray('.hcard').forEach(c=>gsap.fromTo(c,{opacity:.25,scale:.88,rotateY:22,transformPerspective:900},{opacity:1,scale:1,rotateY:0,ease:'none',scrollTrigger:{trigger:c,containerAnimation:tw,start:'left 92%',end:'left 45%',scrub:true}}));
+ return()=>hs.classList.remove('hz')});
+addEventListener('load',()=>ScrollTrigger.refresh());
+}catch(e){console.warn(e);$$('.w').forEach(w=>w.style.opacity=1)}
+$('#cf').addEventListener('submit',e=>{e.preventDefault();const f=e.target;location.href='mailto:adbulrehmanamot@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')});
+// scene stages + lightbox
+window.STG=0;
+const SM={home:0,about:1,experience:2,journey:2,venture:3,geo:4,gallery:4,skills:4,value:5,opps:5,cv:5,contact:5};
+const SI=[['Overview','Port · Energy · Enterprise'],['Dubai Port','Customs, ship & yard planning'],['Energy Sector','Eleven years · Shell Pakistan, Kohat'],['Water Filtration Plant','Drink Zam Zam · CEO since 2022'],['Global Footprint','UAE & Pakistan'],['Open to Opportunities','Logistics · Port · Business Management']];
+function setStage(n){if(window.STG===n)return;window.STG=n;document.body.dataset.st=n;const h=$('#hud');h.classList.add('sw');setTimeout(()=>{$('#hn').textContent='0'+(n+1);$('#ht').textContent=SI[n][0];$('#hd').textContent=SI[n][1];h.classList.remove('sw')},350)}
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const v=SM[e.target.id||'about'];setStage(v===undefined?1:v);e.target.classList.add('on')}}),{rootMargin:'-45% 0px -50% 0px'});
+$$('section').forEach(x=>so.observe(x));
+$$('.gi').forEach(g=>g.addEventListener('click',()=>{$('#lbi').innerHTML=g.querySelector('svg').outerHTML;$('#lbc').textContent=g.querySelector('b').textContent;$('#lb').classList.add('o')}));
+$('#lb').addEventListener('click',()=>$('#lb').classList.remove('o'));addEventListener('keydown',e=>{if(e.key==='Escape')$('#lb').classList.remove('o')});
+$$('.gi,.gal ~ *').forEach(()=>0);
+// 3D scene
+try{
+const R=new THREE.WebGLRenderer({canvas:$('#bg'),antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene();S.fog=new THREE.Fog(0x0a1530,30,115);
+const C=new THREE.PerspectiveCamera(50,1,.1,150);
+S.add(new THREE.AmbientLight(0x8fa3c4,.75));const L=new THREE.DirectionalLight(0xe8c068,1.2);L.position.set(10,16,8);S.add(L);
+const pl=new THREE.PointLight(0xb98a2e,1.2,40);pl.position.set(-8,5,6);S.add(pl);
+const ship=new THREE.Group();S.add(ship);
+const M=(c,m=.5,r=.45)=>new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r});
+const add=(g,m,x,y,z)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);ship.add(o);return o};
+add(new THREE.BoxGeometry(11,1.3,2.8),M(0x2a4a8c),0,.2,0);add(new THREE.BoxGeometry(11.05,.22,2.85),M(0xb98a2e),0,-.35,0);
+const bg=new THREE.ConeGeometry(1.4,2.6,4);bg.rotateY(Math.PI/4);bg.rotateZ(-Math.PI/2);const bow=add(bg,M(0x14264d),6.6,.2,0);bow.scale.set(1,.7,1.5);
+add(new THREE.BoxGeometry(1.7,2.6,2.6),M(0xe8eef7,.2,.6),-4.4,2.1,0);add(new THREE.BoxGeometry(.2,.45,2.7),M(0x0a1530),-3.52,2.7,0);add(new THREE.BoxGeometry(.5,1,.5),M(0xb98a2e),-4.6,3.9,0);
+const cols=[0x14264d,0x1f3a73,0xb98a2e,0x8fa3c4,0x2a4a8c,0xe8c068],cg=new THREE.BoxGeometry(.92,.52,.8);
+for(let i=0;i<8;i++)for(let k=-1;k<=1;k++){const h=1+Math.floor(Math.random()*3);for(let y=0;y<h;y++){const c=add(cg,M(cols[(Math.random()*6)|0],.3,.55),-2.9+i*.98,.95+y*.54,k*.86);c.position.y+=12;c.userData={ty:.95+y*.54,d:i*.12+Math.random()*.6};
+ c.add(new THREE.LineSegments(new THREE.EdgesGeometry(cg),new THREE.LineBasicMaterial({color:0xe8c068,transparent:true,opacity:.3})))}}
+const wg=new THREE.PlaneGeometry(200,200,80,80);wg.rotateX(-Math.PI/2);
+const w1=new THREE.Mesh(wg,new THREE.MeshBasicMaterial({color:0x081028}));w1.position.y=-.45;S.add(w1);
+const w2=new THREE.Mesh(wg,new THREE.MeshBasicMaterial({color:0x2f4f8f,wireframe:true,transparent:true,opacity:.4}));w2.position.y=-.43;S.add(w2);
+const P=new THREE.Group();P.position.set(-27,0,-12);P.scale.setScalar(1.3);S.add(P);
+const pm=(g,m,x,y,z)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);P.add(o);return o};
+pm(new THREE.BoxGeometry(17,.7,12),M(0x1f3a73,.2,.7),0,-.1,0);pm(new THREE.BoxGeometry(17.1,.12,12.1),M(0x2c4478),0,.2,0);
+pm(new THREE.BoxGeometry(6.4,2.8,4),M(0xe8eef7,.2,.6),3.8,1.65,-2.5);pm(new THREE.BoxGeometry(6.7,.28,4.3),M(0x14264d),3.8,3.15,-2.5);
+const sc=document.createElement('canvas');sc.width=512;sc.height=96;const sx=sc.getContext('2d');sx.fillStyle='#14264d';sx.fillRect(0,0,512,96);sx.strokeStyle='#e8c068';sx.lineWidth=5;sx.strokeRect(4,4,504,88);sx.fillStyle='#e8c068';sx.font='bold 46px Georgia';sx.textAlign='center';sx.fillText('DRINK ZAM ZAM',256,63);
+const sign=new THREE.Mesh(new THREE.PlaneGeometry(4.8,.9),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),side:THREE.DoubleSide}));sign.position.set(3.8,2.5,-.47);P.add(sign);
+pm(new THREE.BoxGeometry(1,1.8,.1),M(0x14264d),1.4,1.15,-.47);
+[-6,-3.6,-1.2].forEach(x=>{pm(new THREE.CylinderGeometry(1,1,3,28),M(0x8fa3c4,.7,.3),x,1.85,2);pm(new THREE.CylinderGeometry(1.03,1.03,.2,28),M(0xb98a2e),x,2.5,2);pm(new THREE.SphereGeometry(1,20,10,0,Math.PI*2,0,Math.PI/2),M(0x8fa3c4,.7,.3),x,3.35,2);
+ const r=pm(new THREE.CylinderGeometry(.16,.16,1.6,10),M(0xb98a2e,.6),x,.8,3.25)});
+const pipe=pm(new THREE.CylinderGeometry(.18,.18,8,12),M(0xb98a2e,.6),-3.6,.5,3.3);pipe.rotation.z=Math.PI/2;
+pm(new THREE.CylinderGeometry(1.5,1.5,3.6,32,1,true),new THREE.MeshStandardMaterial({color:0x9fd0ff,transparent:true,opacity:.22,metalness:.6,roughness:.1,side:THREE.DoubleSide}),-6,2,-3);
+const wtr=pm(new THREE.CylinderGeometry(1.42,1.42,3,32),new THREE.MeshStandardMaterial({color:0x2a8cff,emissive:0x1a60c0,emissiveIntensity:.8,transparent:true,opacity:.75}),-6,1.8,-3);
+const bl=new THREE.PointLight(0x4aa8ff,1.6,14);bl.position.set(-6,3,-3);P.add(bl);
+pm(new THREE.BoxGeometry(9,.22,.95),M(0x14264d,.5),4.2,.5,1.4);
+const bots=[];for(let i=0;i<9;i++){const b=new THREE.Group();const a=new THREE.Mesh(new THREE.CylinderGeometry(.17,.17,.5,14),new THREE.MeshStandardMaterial({color:0x6fb8ff,transparent:true,opacity:.85}));const c=new THREE.Mesh(new THREE.CylinderGeometry(.08,.08,.1,10),M(0xb98a2e));c.position.y=.3;b.add(a,c);b.position.set(0,.86,1.4);P.add(b);bots.push(b)}
+const fa=[];for(let i=0;i<90;i++)fa.push((Math.random()-.5)*1.4,Math.random()*3,(Math.random()-.5)*1.4);
+const fg=new THREE.BufferGeometry();fg.setAttribute('position',new THREE.Float32BufferAttribute(fa,3));const fp=new THREE.Points(fg,new THREE.PointsMaterial({color:0x9fd0ff,size:.12,transparent:true,opacity:.9}));fp.position.set(-6,3.6,-3);P.add(fp);
+[[-.8,-.8],[.8,-.8],[-.8,.8],[.8,.8]].forEach(([dx,dz])=>pm(new THREE.CylinderGeometry(.09,.09,4.4,8),M(0xb98a2e),8+dx,2.4,-4+dz));
+pm(new THREE.CylinderGeometry(1.4,1.4,1.6,28),M(0x8fa3c4,.7,.3),8,5.4,-4);pm(new THREE.ConeGeometry(1.4,.8,28),M(0x14264d),8,6.6,-4);
+for(let i=0;i<3;i++){const v=pm(new THREE.CylinderGeometry(.38,.38,4.6,16),M(0x2a4a8c,.6,.3),-1.6,.9+i*.8,-4.6);v.rotation.z=Math.PI/2}
+const mkTruck=(par,cc)=>{const g=new THREE.Group();const cab=new THREE.Mesh(new THREE.BoxGeometry(1,.9,1.1),M(0x14264d));cab.position.set(1.5,.7,0);const cg=new THREE.Mesh(new THREE.BoxGeometry(2.6,1.1,1.2),M(cc,.3,.5));cg.position.set(-.1,.85,0);g.add(cab,cg);[-.9,.1,1.5].forEach(x=>{const w=new THREE.Mesh(new THREE.CylinderGeometry(.28,.28,1.3,12),M(0x0a1530));w.rotation.x=Math.PI/2;w.position.set(x,.28,0);g.add(w)});par.add(g);return g};
+const dt=mkTruck(P,0x6fb8ff);dt.position.set(-9,.4,5.2);
+// quay + gantry cranes (dock)
+const qm=new THREE.Mesh(new THREE.BoxGeometry(26,.7,5),M(0x1f3a73,.2,.7));qm.position.set(0,-.1,-5.6);S.add(qm);
+const qs=new THREE.Mesh(new THREE.BoxGeometry(26.1,.12,5.1),M(0x2c4478));qs.position.set(0,.22,-5.6);S.add(qs);
+const cranes=[];
+[-3,3.5].forEach((x,i)=>{const g=new THREE.Group();g.position.set(x,.3,-5.6);S.add(g);const cm=M(0xb98a2e,.5,.4);
+ [[-.9,-1.6],[.9,-1.6],[-.9,1.2],[.9,1.2]].forEach(([dx,dz])=>{const l=new THREE.Mesh(new THREE.BoxGeometry(.18,5,.18),cm);l.position.set(dx,2.5,dz);g.add(l)});
+ const bm=new THREE.Mesh(new THREE.BoxGeometry(.3,.3,11),cm);bm.position.set(0,5.1,2.4);g.add(bm);
+ const tr=new THREE.Group();tr.position.y=5.1;g.add(tr);tr.add(new THREE.Mesh(new THREE.BoxGeometry(.8,.35,.6),M(0x14264d)));
+ const cab=new THREE.Mesh(new THREE.BoxGeometry(.03,1,.03),new THREE.MeshBasicMaterial({color:0xe8c068}));tr.add(cab);
+ const cc=new THREE.Mesh(new THREE.BoxGeometry(.92,.52,.8),M(cols[(i*2+1)%6]));tr.add(cc);cranes.push({tr,cc,cab,i})});
+// energy depot (Shell Pakistan era)
+const D=new THREE.Group();D.position.set(26,0,-14);D.scale.setScalar(1.2);S.add(D);
+const dm=(g,m,x,y,z)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);D.add(o);return o};
+dm(new THREE.BoxGeometry(18,.7,12),M(0x1f3a73,.2,.7),0,-.1,0);dm(new THREE.BoxGeometry(18.1,.12,12.1),M(0x2c4478),0,.2,0);
+[-6,-2.2,1.6].forEach(x=>{dm(new THREE.CylinderGeometry(1.6,1.6,3.4,28),M(0xe8eef7,.4,.4),x,2,-2.5);dm(new THREE.CylinderGeometry(1.63,1.63,.25,28),M(0xb98a2e),x,2.6,-2.5);dm(new THREE.SphereGeometry(1.6,20,10,0,Math.PI*2,0,Math.PI/2),M(0xe8eef7,.4,.4),x,3.7,-2.5)});
+dm(new THREE.SphereGeometry(1.7,24,16),M(0xe8eef7,.4,.4),5.8,2.9,-2.5);dm(new THREE.CylinderGeometry(.6,.9,1.2,12),M(0x8fa3c4),5.8,.9,-2.5);
+[.8,1.2].forEach(y=>{const pp=dm(new THREE.CylinderGeometry(.14,.14,14,10),M(0xb98a2e,.6),0,y,.3);pp.rotation.z=Math.PI/2});
+dm(new THREE.BoxGeometry(3.5,2,2.4),M(0xe8eef7,.2,.6),-6.5,1.3,3.2);dm(new THREE.BoxGeometry(3.7,.25,2.6),M(0x14264d),-6.5,2.4,3.2);
+dm(new THREE.BoxGeometry(18,.06,2),M(0x0a1530),0,.25,4.8);
+const dl=new THREE.PointLight(0xff9a4a,1.5,20);dl.position.set(0,4,0);D.add(dl);
+const tt=mkTruck(D,0xe8eef7);tt.position.set(-9,.3,4.8);
+const pa=[];for(let i=0;i<600;i++)pa.push((Math.random()-.5)*90,Math.random()*30,(Math.random()-.5)*90);
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.Float32BufferAttribute(pa,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xe8c068,size:.09,transparent:true,opacity:.75}));S.add(pts);
+const pos=wg.attributes.position,base=Float32Array.from(pos.array);
+let mx=0,my=0;addEventListener('mousemove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const sz=()=>{R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()};addEventListener('resize',sz);sz();
+const V=(x,y,z)=>new THREE.Vector3(x,y,z),K=h=>new THREE.Color(h);
+const wp=[{p:V(0,10,28),l:V(-13,1.5,-6),c:K(0xe8c068),f:K(0x0a1530)},{p:V(12,5,11),l:V(0,2,-3),c:K(0xe8c068),f:K(0x0c1a3a)},{p:V(38,8,2),l:V(26,2,-14),c:K(0xff9a4a),f:K(0x1a1424)},{p:V(-14,7,4),l:V(-27,2.5,-12),c:K(0x6fb8ff),f:K(0x08203a)},{p:V(0,28,44),l:V(0,0,-10),c:K(0xe8eef7),f:K(0x0a1530)},{p:V(-6,3.5,22),l:V(-4,3,-10),c:K(0xe8c068),f:K(0x140f1e)}];
+C.position.copy(wp[0].p);const tp=V(0,0,0),cl=wp[0].l.clone();
+const clk=new THREE.Clock();
+(function loop(){const t=clk.getElapsedTime();
+ for(let i=0;i<pos.count;i++){const x=base[i*3],z=base[i*3+2];pos.array[i*3+1]=Math.sin(x*.25+t*1.1)*.35+Math.cos(z*.2+t*.9)*.3}pos.needsUpdate=true;
+ ship.children.forEach(c=>{if(c.userData.ty!==undefined){c.position.y+=(c.userData.ty-c.position.y)*(t>c.userData.d+1?.05:0)}});
+ ship.position.y=Math.sin(t*1.1)*.16;ship.rotation.z=Math.sin(t*.9)*.025;ship.rotation.x=Math.cos(t*.7)*.02;
+ bots.forEach((b,i)=>{b.position.x=-.2+((t*1.3+i)%9)});
+ wtr.scale.y=1+Math.sin(t*1.5)*.04;wtr.material.emissiveIntensity=.8+Math.sin(t*2)*.25;
+ const fq=fg.attributes.position;for(let i=0;i<fq.count;i++){let y=fq.array[i*3+1]+.03+Math.random()*.01;if(y>3.2)y=0;fq.array[i*3+1]=y}fq.needsUpdate=true;
+ cranes.forEach(({tr,cc,cab,i})=>{tr.position.z=2.4+Math.sin(t*.5+i*2)*3.2;cc.position.y=-2.4+Math.sin(t*.9+i)*.8;const h=-cc.position.y-.26;cab.scale.y=h;cab.position.y=-h/2});
+ dt.position.x=((t*1.6)%20)-10;tt.position.x=((t*2)%22)-11;
+ const W=wp[window.STG||0];
+ tp.set(W.p.x+Math.sin(t*.15)*2.5+mx*4,W.p.y-my*2+Math.sin(t*.3)*.6,W.p.z+Math.cos(t*.15)*2);
+ C.position.lerp(tp,.022);cl.lerp(W.l,.035);C.lookAt(cl);
+ L.color.lerp(W.c,.03);pl.color.lerp(W.c,.03);S.fog.color.lerp(W.f,.03);
+ vel*=.88;C.fov+=((50+Math.min(Math.abs(vel)*.4,14))-C.fov)*.1;C.updateProjectionMatrix();pts.rotation.y=t*.015;R.render(S,C);requestAnimationFrame(loop)})();
+}catch(e){console.warn('3D disabled',e)}
+</script>
+</body>
+</html>
